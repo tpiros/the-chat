@@ -1,0 +1,19 @@
+{
+  "name": "memory",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "@google-cloud/firestore": "^7.11.3",
+    "@google/genai": "^1.13.0",
+    "better-sqlite3": "^12.2.0",
+    "chalk": "^5.5.0"
+  }
+}
